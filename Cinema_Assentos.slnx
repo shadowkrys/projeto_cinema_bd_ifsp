@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Database/">
+    <File Path="../../../../../Nova pasta/consultas_cinema.sql" />
+    <File Path="../../../../../Nova pasta/db_cinema_ifsp_completo.sql" />
+  </Folder>
+  <Project Path="Cinema_Assentos.csproj" />
+</Solution>

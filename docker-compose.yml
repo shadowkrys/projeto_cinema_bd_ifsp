@@ -1,0 +1,17 @@
+services:
+  mysql-cinema:
+    image: mysql:8.0
+    container_name: mysql_cinema_ifsp
+    restart: unless-stopped
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: db_cinema_ifsp
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./Database/db_cinema_ifsp_completo.sql:/docker-entrypoint-initdb.d/init.sql
+      - mysql_cinema_data:/var/lib/mysql
+
+volumes:
+  mysql_cinema_data:
